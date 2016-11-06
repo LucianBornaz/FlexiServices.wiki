@@ -1,1 +1,2 @@
-Welcome to the FlexiServices wiki!
+FlexiServices is a library which helps to run classes as WCF services without code change.
+
