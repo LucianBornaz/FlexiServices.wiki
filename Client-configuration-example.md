@@ -1,4 +1,3 @@
-    
     <configuration>
       <system.serviceModel>
 
